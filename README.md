@@ -1,32 +1,24 @@
 # FCC Video Proposal Builder
 
-An internal sales tool built for **First Choice Cyber** that generates structured, personalized video proposal scripts for healthcare AI governance engagements.
+A React-based tool for building structured, personalized video proposal scripts. Select a client profile, walk through a guided script framework, and record with a built-in teleprompter.
 
-## What It Does
+## Features
 
-The Video Proposal Builder provides ready-to-read scripts for recording personalized video proposals to prospective clients. It covers the full sales conversation — from the opening hook through case studies, live solution demos, and the closing call to action.
+- **Client Profile Selector** — Choose from multiple configurable client types, each with tailored scripts, pricing anchors, and delivery guidance
 
-### Key Features
-
-- **Client Profile Selector** — Choose from four client types, each with tailored scripts, pricing anchors, and delivery guidance:
-  - Small Dental Practice (1–3 locations)
-  - Dental Group / DSO (4–20 locations)
-  - Healthcare SaaS (tech companies)
-  - Health System / IDN (enterprise)
-
-- **4-Section Video Framework** — Each proposal follows a proven structure:
+- **4-Section Video Framework** — Each proposal follows a structured flow:
   1. **Introduction** — Hook the viewer, establish credibility, frame the problem
-  2. **Case Studies** — Prove it with a relevant, anonymous client story
-  3. **Live Solution** — Walk through actual deliverables and engagement phases
-  4. **Call to Action** — One clear next step (the discovery call)
+  2. **Case Studies** — Prove it with a relevant story
+  3. **Live Solution** — Walk through deliverables and engagement phases
+  4. **Call to Action** — One clear next step
 
-- **Teleprompter Mode** — Full-screen scrolling script view with adjustable speed for live recording sessions
+- **Teleprompter Mode** — Full-screen scrolling script view with adjustable scroll speed for hands-free recording
 
-- **Recording Timer** — Built-in REC/STOP timer to track video duration against target times
+- **Recording Timer** — Built-in REC/STOP timer to track video duration against per-section target times
 
 - **Delivery Notes** — Section-specific coaching tips for tone, energy, and presentation technique
 
-- **Pre-Recording Checklist** — Camera, lighting, personalization, and platform reminders
+- **Pre-Recording Checklist** — Camera, lighting, personalization, and platform setup reminders
 
 ## Tech Stack
 
@@ -54,7 +46,3 @@ npm run build
 3. Personalize the `[bracketed placeholders]` with client-specific details
 4. Toggle **Teleprompter Mode** when you're ready to record
 5. Hit **REC** and deliver the script naturally
-
-## License
-
-Private — First Choice Cyber internal use only.
